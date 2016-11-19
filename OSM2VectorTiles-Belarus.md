@@ -1,5 +1,3 @@
-# OSM2VectorTiles Belarus #
-
 Это форк проекта [osm2vectortiles](https://github.com/osm2vectortiles/osm2vectortiles)
 
 Основные отличия:
