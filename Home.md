@@ -26,6 +26,12 @@ chmod +x /usr/local/bin/docker-compose
 sudo apt install sqlite3
 ```
 
+* Устанавливаем postgres
+```
+sudo apt-get update
+sudo apt-get install postgresql postgresql-contrib
+```
+
 ## [Генерация векторных тайлов](https://github.com/vitalcrazz/osm2vectortiles/wiki/Генерация-тайлов) ##
 
 ## [Обновление векторных тайлов](https://github.com/vitalcrazz/osm2vectortiles/wiki/Обновление-тайлов) ##
