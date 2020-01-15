@@ -38,3 +38,4 @@ sudo apt-get install postgresql postgresql-contrib
 
 ## [Настройка и запуск тайлсервера](https://github.com/vitalcrazz/osm2vectortiles/wiki/Тайлсервер) ##
 
+## [Распаковка тайлов из tiles.mbtiles (sqlite) в файлы для отдачи их nginx](https://github.com/vitalcrazz/osm2vectortiles/wiki/Распаковка-тайлов) ##
